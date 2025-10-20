@@ -6,7 +6,7 @@
 
 int main()
 {
-    std::cout << "Hello World and... !\n";
+    std::cout << "Hello World and.... !\n";
     show("Privetstvuy vas, tovarishi!");
 }
 
